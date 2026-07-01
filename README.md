@@ -1,6 +1,129 @@
-# remote_tv
+# Android TV Remote App
 
-A new Flutter project.
+A Flutter-based Android TV Remote application that allows users to control their Android TV over a local Wi-Fi network. The mobile device and Android TV must be connected to the same Wi-Fi network for successful communication.
+
+## Features
+
+* 📺 Android TV remote control
+* 📶 P2P communication over local Wi-Fi
+* 🔗 Automatic device discovery on the same network
+* 🎮 Navigation controls (Up, Down, Left, Right, OK)
+* 🔊 Volume control
+* 🏠 Home button support
+* ⬅️ Back button support
+* ⌨️ Text input support
+* 🌍 Multi-language localization
+* ⚪ Clean White Theme UI
+* 📱 Cross-platform Flutter application
+
+## Project Structure
+
+```text
+lib/
+│
+├── Controller/
+│   ├── Device Controller
+│   ├── Remote Controller
+│   └── Network Controller
+│
+├── Routes/
+│   └── App Routes
+│
+├── core/
+│   ├── Constants
+│   ├── Utilities
+│   └── Theme Configuration
+│
+├── localization/
+│   ├── Language Files
+│   └── Translation Management
+│
+├── model/
+│   └── Device Models
+│
+├── view/
+│   ├── Home Screen
+│   ├── Device Discovery Screen
+│   ├── Remote Screen
+│   └── Settings Screen
+│
+└── main.dart
+
+android/
+ios/
+assets/
+```
+
+## Requirements
+
+* Flutter SDK 3.22.x
+* Dart SDK
+* Android TV device
+* Mobile phone and TV connected to the same Wi-Fi network
+
+
+
+
+### 2. Install Dependencies
+
+```bash
+flutter pub get
+```
+
+### 3. Run Application
+
+Check Flutter version:
+
+```bash
+flutter --version
+```
+
+Expected Flutter version:
+
+```bash
+Flutter 3.22.x
+```
+
+Run the app:
+
+```bash
+flutter run
+```
+
+## How It Works
+
+1. Connect your Android TV and mobile device to the same Wi-Fi network.
+2. Launch the application.
+3. Scan for available Android TV devices.
+4. Select your TV from the discovered devices.
+5. Pair the device if required.
+6. Use the remote interface to control your TV.
+
+## Supported Features
+
+* Device Discovery
+* Remote Navigation
+* Volume Control
+* Text Input
+* Language Switching
+* Network-Based Pairing
+* White Theme Interface
+
+## Technologies Used
+
+* Flutter 3.22
+* Dart
+* Android TV Remote Protocol
+* Local Network Communication (Wi-Fi)
+* Localization Support
+
+## Developer
+
+Developed using Flutter as a complete Android TV Remote solution with multilingual support and local network connectivity.
+
+## License
+
+This project is intended for educational and personal use.
 
 ## Getting Started
 <p align="center">
